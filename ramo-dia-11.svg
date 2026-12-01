@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" role="img" aria-labelledby="title desc">
+  <title id="title">Ramo de tulipanes y rosas rosas para Grace</title>
+  <desc id="desc">Ilustración suave, estilo acuarela, de un ramo rosa con tulipanes, rosas y unos pocos destellos.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4f5"/><stop offset=".55" stop-color="#f5c9d3"/><stop offset="1" stop-color="#edb2c2"/></linearGradient>
+    <linearGradient id="pink" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#f8cbd7"/><stop offset=".55" stop-color="#e88da8"/><stop offset="1" stop-color="#cf6689"/></linearGradient>
+    <linearGradient id="petalLight" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffe0e7"/><stop offset="1" stop-color="#e997ae"/></linearGradient>
+    <filter id="wash" x="-12%" y="-12%" width="124%" height="124%"><feTurbulence type="fractalNoise" baseFrequency=".025" numOctaves="2" seed="11" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="2" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <ellipse cx="264" cy="391" rx="137" ry="18" fill="#d9adba" opacity=".22" filter="url(#soft)"/>
+  <g filter="url(#wash)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tall stems and soft leaves -->
+    <g fill="none" stroke="#66836e" stroke-width="8" opacity=".78">
+      <path d="M258 330 C250 272 195 220 166 149"/><path d="M260 330 C263 258 275 194 282 116"/><path d="M267 331 C294 265 345 218 373 165"/>
+      <path d="M257 333 C230 265 225 228 228 184"/><path d="M266 331 C292 283 310 253 316 207"/>
+    </g>
+    <g fill="#8daf91" opacity=".75" stroke="#6f9277" stroke-width="2">
+      <path d="M223 269 C174 263 158 235 157 209 C190 215 215 233 223 269Z"/><path d="M247 293 C202 300 177 286 166 263 C200 260 228 270 247 293Z"/>
+      <path d="M282 274 C321 241 353 244 373 255 C345 278 315 287 282 274Z"/><path d="M291 298 C332 288 357 302 365 323 C333 327 308 318 291 298Z"/>
+      <path d="M256 242 C223 218 220 192 230 172 C253 193 264 216 256 242Z"/>
+    </g>
+    <!-- tulips -->
+    <g stroke="#d77d98" stroke-width="3">
+      <path d="M133 157 C125 122 137 97 151 81 C151 103 162 104 168 77 C176 102 187 102 191 83 C204 111 201 137 185 159 C169 176 146 173 133 157Z" fill="url(#pink)"/>
+      <path d="M250 122 C239 87 249 62 266 45 C265 69 279 69 284 41 C293 67 306 68 309 48 C324 77 319 102 303 123 C288 139 266 139 250 122Z" fill="url(#petalLight)"/>
+      <path d="M351 174 C341 140 352 116 367 99 C366 122 379 122 385 95 C395 121 407 122 411 102 C425 131 420 155 404 176 C388 193 366 191 351 174Z" fill="url(#pink)"/>
+    </g>
+    <g fill="none" stroke="#f9d4df" stroke-width="4" opacity=".8"><path d="M151 154 C158 135 158 114 153 91"/><path d="M273 119 C281 101 281 78 277 57"/><path d="M371 171 C380 151 380 130 377 108"/></g>
+    <!-- roses: loose, watercolor-like layered petals -->
+    <g stroke="#d27591" stroke-width="2.5">
+      <g transform="translate(213 183)"><circle r="36" fill="url(#pink)"/><path d="M-25 -5 C-28 -25 -6 -34 7 -24 C23 -34 36 -14 26 1 C35 18 14 33 0 25 C-15 35 -32 16 -25 -5Z" fill="url(#petalLight)"/><path d="M-15 -4 C-15 -18 2 -21 10 -12 C21 -15 25 -1 16 6 C15 18 -1 20 -6 10 C-17 10 -22 0 -15 -4Z" fill="#de7895"/><path d="M-6 -3 C-4 -12 9 -11 11 -3 C15 5 4 12 -2 7 C-9 6 -11 0 -6 -3Z" fill="#f7c5d2"/></g>
+      <g transform="translate(311 194) scale(.94)"><circle r="35" fill="url(#petalLight)"/><path d="M-25 -3 C-31 -20 -10 -34 4 -24 C21 -34 34 -15 26 1 C36 18 15 32 0 25 C-16 34 -34 15 -25 -3Z" fill="url(#pink)"/><path d="M-14 -5 C-15 -18 0 -23 10 -13 C22 -15 26 -1 16 7 C14 18 0 20 -7 10 C-17 10 -21 0 -14 -5Z" fill="#e78eaa"/><path d="M-5 -2 C-4 -11 9 -12 12 -3 C15 5 4 12 -2 7 C-8 5 -10 0 -5 -2Z" fill="#f9d7df"/></g>
+      <g transform="translate(261 166) scale(.78)"><circle r="33" fill="#eda5b7"/><path d="M-24 -2 C-30 -20 -8 -31 5 -23 C20 -31 33 -12 24 2 C34 17 13 30 0 23 C-14 33 -31 14 -24 -2Z" fill="#f6c3d0"/><path d="M-12 -5 C-14 -17 2 -21 10 -12 C21 -14 23 0 14 7 C13 18 -1 18 -6 9 C-16 10 -19 0 -12 -5Z" fill="#db7894"/><path d="M-4 -2 C-3 -10 8 -10 10 -2 C13 5 4 10 -1 6 C-7 5 -8 0 -4 -2Z" fill="#fbe0e6"/></g>
+    </g>
+    <!-- simple pink wrapping and bow -->
+    <path d="M132 246 C170 271 218 282 263 279 C309 282 357 270 396 244 L354 382 C321 399 291 407 263 407 C232 407 200 398 168 381Z" fill="url(#paper)" stroke="#dd9bac" stroke-width="3" opacity=".93"/>
+    <path d="M145 261 C183 283 224 292 263 289 C304 291 344 281 382 259" fill="none" stroke="#fff8f8" stroke-width="8" opacity=".85"/>
+    <path d="M263 295 C239 274 212 282 224 300 C233 313 251 307 263 299 C277 310 296 311 303 298 C311 280 283 273 263 295Z" fill="#dc86a0" stroke="#c66b87" stroke-width="3"/>
+    <path d="M260 300 C252 322 248 336 243 350 M266 300 C276 322 281 338 285 352" fill="none" stroke="#cc708d" stroke-width="6"/>
+  </g>
+  <!-- just a few tiny pink sparkles -->
+  <g fill="#e89ab0" opacity=".78"><path d="M94 139 Q100 136 102 127 Q104 136 111 139 Q104 141 102 150 Q100 142 94 139Z"/><path d="M420 228 Q425 226 427 219 Q429 226 435 228 Q429 230 427 237 Q425 231 420 228Z"/><circle cx="111" cy="207" r="3"/><circle cx="413" cy="119" r="3"/></g>
+</svg>
